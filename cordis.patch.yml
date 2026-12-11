@@ -1,0 +1,8 @@
+- insert:
+    - id: quota-chime
+      name: '@local/dsh-quota-chime'
+      config:
+        apiKeyEnv: DEEPSEEK_API_KEY
+        baseUrl: https://api.deepseek.com
+        cacheMs: 15000
+        timeoutMs: 10000

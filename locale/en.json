@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quota",
+    "description": "Shows the remaining DeepSeek API key credit, today's estimated spend and the current billing window in a left-sidebar panel, and plays a chime when a conversation finishes."
+  },
+  "panel": "Quota"
+}

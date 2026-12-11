@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "额度",
+    "description": "在左侧栏查看 DeepSeek API Key 剩余额度、今日消费与计费时段，并在对话完成时播放网页提示音。"
+  },
+  "panel": "额度"
+}
