@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-quota-chime",
+    "zh": "额度查询（dsh-quota-chime）"
+  },
+  "description": {
+    "en": "DeepSeek balance, today's estimated spend, billing window and a completion chime in the DSH sidebar.",
+    "zh": "DSH 侧栏显示 DeepSeek 余额/今日消耗、计费高峰时段，并在对话完成时播放提示音。"
+  },
+  "metadata": {
+    "categories": {
+      "usage": {
+        "title": {
+          "en": "Usage & billing",
+          "zh": "用量与计费"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-quota-chime",
+      "title": {
+        "en": "Quota & chime",
+        "zh": "额度"
+      },
+      "description": {
+        "en": "Left-sidebar balance and today's spend, peak/off-peak billing window, completion chime, and a phone access link.",
+        "zh": "侧栏显示余额（今日消耗）、计费高峰/空闲时段，对话完成播放提示音，并提供手机访问链接。"
+      },
+      "icon": "icon.svg",
+      "author": "luguangbiao",
+      "homepage": "https://github.com/luguangbiao/dsh-quota-chime",
+      "repository": {
+        "url": "https://github.com/luguangbiao/dsh-quota-chime"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [
+          "deepseek",
+          "balance",
+          "quota",
+          "billing",
+          "chime",
+          "sidebar"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.1",
+          "publishTimestamp": 1797002353,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/luguangbiao/dsh-quota-chime",
+            "commit": "9540db8259620aa265fe731c080b5dcd85069783"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
